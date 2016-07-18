@@ -6,7 +6,10 @@
  - [vaggos2002](https://github.com/vaggos2002/py-angel-sensor)
 
    Python samlples without the need of a BLED112
+
+
  - [frals](https://github.com/frals/angel-sdk/tree/)
+
    sampe-app now stays active in the background, so your device stays connected
-   - still crashes when in landscape-mode
+   * still crashes when in landscape-mode
 
