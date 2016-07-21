@@ -8,7 +8,7 @@
    Python samples without the need of a BLED112
 
 
- - [frals](https://github.com/frals/angel-sdk/tree/)
+ - [frals](https://github.com/frals/angel-sdk/)
 
    sample-app now stays active in the background, so your device stays connected
    * still crashes when in landscape-mode
