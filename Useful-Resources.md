@@ -24,8 +24,11 @@
  
 ### [RunnerUp](https://github.com/jonasoreland/runnerup) ([Google Play](play.google.com/store/apps/details?id=org.runnerup), [F-Droid](https://f-droid.org/repository/browse/?fdid=org.runnerup))
 
+   [Current bug-tracker-bug](https://github.com/jonasoreland/runnerup/issues/418)
+
    Bluetooth SMART (BLE) recognizes AngelSensor right out of the box if you are on Android 4.3 or lower.
    Even though the same UUID is advertised by AngelSensor, the app won't find it when scanned with it.
+
    A simple workaround is the following patch which activates the legacy without scan:
   ```
 @@ -65,7 +66,7 @@ public class AndroidBLEHRProvider extends BtHRBase implements HRProvider {
