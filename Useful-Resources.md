@@ -1,12 +1,15 @@
 ## Documentation
  - [developers protocols](http://angelsensor.com/protocols/)
  - [heart rate](https://developer.bluetooth.org/gatt/services/Pages/ServiceViewer.aspx?u=org.bluetooth.service.heart_rate.xml)
+ - [facebook group](https://www.facebook.com/groups/angelsensor/)
+
 
 ## Forks and Repos
  - [vaggos2002](https://github.com/vaggos2002/py-angel-sensor)
 
    Python samples without the need of a BLED112
 
+ - [more Bluetooth](https://gist.github.com/williamsdoug/2c0bf95c068fbe6f027c56927b41a62d)
 
  - [frals](https://github.com/frals/angel-sdk/)
 
