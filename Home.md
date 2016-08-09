@@ -5,3 +5,5 @@ If you encountered a problem, look if it is already in [Common Problems](https:/
 
 ## Solutions
 You found a useful app or repository, feel free to add it to [Useful Resources](https://github.com/AngelSensorCommunityEdition/angel-sdk-community/wiki/Useful-Resources).
+
+Got something to discuss? Add a topic to the [OpenHardware-Forum](https://www.openhealthhub.org/c/open-medical-hardware).
